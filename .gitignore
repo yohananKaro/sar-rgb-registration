@@ -1,0 +1,15 @@
+# data and large files stay out of the repo (rebuild with build_dataset_v3.py; samples + weights are in the GitHub Release)
+data/
+_to_delete/
+qgis_demo/
+qgis_fresh/
+showcase/
+*.tif
+*.tiff
+*.zip
+*.pt
+*.pth
+PROJECT_LOG.backup*
+__pycache__/
+.ipynb_checkpoints/
+.claude/
