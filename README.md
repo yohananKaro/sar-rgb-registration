@@ -56,13 +56,17 @@ The learned matcher is shift-equivariant by construction (convolutions + correla
 | `METHODS_CLASSICAL.md` | The classical baseline, every parameter |
 | `PROJECT_LOG.md` | The full research log, including every failure (Hebrew) |
 | `*.py` | Early analysis scripts (v1/v2 data, bias between orbits, consistency tests) |
+| `model/`, `results/`, `sample_data/` | Trained weights, evaluation tables, and 3 sample cities to run NB7 |
 | `assets/` | Figures and GIFs |
 
 ## Run it
 
-1. Download the files from the [latest Release](../../releases/latest) and put them in your Google Drive:
-   * `MyDrive/sar_rgb_results/`: `best_v3_learnedcfog_B_minima.pt`, `summary_v3_learnedcfog_eval.csv`, `truth_classical_v3_learnedcfog.csv`
-   * `MyDrive/sar_rgb_fresh/`: the 9 GeoTIFFs from `sar_rgb_fresh.zip` (Beer Sheva, Lyon, Ankara)
+Everything needed is in this repository:
+* `model/best_v3_learnedcfog_B_minima.pt`: the trained learned matcher (24 MB)
+* `results/`: the evaluation table of the 22 held-out cities and the SAR reference per city
+* `sample_data/sar_rgb_fresh/`: 9 GeoTIFFs of 3 brand-new cities (Beer Sheva, Lyon, Ankara): RGB + ascending/descending mean SAR
+
+1. Copy them to your Google Drive: the `.pt` file and the two `.csv` files into `MyDrive/sar_rgb_results/`, the 9 GeoTIFFs into `MyDrive/sar_rgb_fresh/`.
 2. Open `colab/SARRGB_NB7_showcase.ipynb` in Colab, choose a T4 GPU, Run all (about 10 minutes).
 
 **Your own city:** add it to the `FRESH` list in `build_dataset_v3.py`, run `python build_dataset_v3.py scan --fresh` and

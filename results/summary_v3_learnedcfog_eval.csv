@@ -1,0 +1,37 @@
+method,patch,test,input,answered,CE90top50,CE90all,median
+"classical (chan, med0)",128,real,ASC,100%,10.0,11.2,5.6
+"classical (chan, med0)",128,real,DESC,100%,10.2,11.5,6.0
+"classical (chan, med0)",128,real,ASC+DESC,100%,5.9,6.9,3.3
+A scratch,128,real,ASC,100%,6.1,7.8,3.3
+A scratch,128,real,DESC,100%,8.2,9.0,4.4
+A scratch,128,real,ASC+DESC,100%,4.3,5.5,2.6
+B minima-backbone,128,real,ASC,100%,6.0,7.5,3.5
+B minima-backbone,128,real,DESC,100%,8.4,8.6,3.9
+B minima-backbone,128,real,ASC+DESC,100%,4.0,4.7,2.3
+"classical (chan, med0)",128,synthetic,ASC,100%,10.0,11.2,5.6
+"classical (chan, med0)",128,synthetic,DESC,100%,10.2,11.5,6.0
+"classical (chan, med0)",128,synthetic,ASC+DESC,100%,5.9,6.9,3.3
+A scratch,128,synthetic,ASC,100%,6.2,7.8,3.3
+A scratch,128,synthetic,DESC,100%,8.1,9.0,4.4
+A scratch,128,synthetic,ASC+DESC,100%,4.3,5.5,2.6
+B minima-backbone,128,synthetic,ASC,100%,6.3,7.5,3.5
+B minima-backbone,128,synthetic,DESC,100%,8.4,8.5,3.9
+B minima-backbone,128,synthetic,ASC+DESC,100%,4.1,4.7,2.3
+"classical (chan, med0)",256,real,ASC,100%,7.4,7.7,4.1
+"classical (chan, med0)",256,real,DESC,100%,6.9,8.8,4.6
+"classical (chan, med0)",256,real,ASC+DESC,100%,3.3,3.5,1.8
+A scratch,256,real,ASC,100%,4.4,5.8,2.7
+A scratch,256,real,DESC,100%,7.7,7.5,3.9
+A scratch,256,real,ASC+DESC,100%,3.5,4.2,2.1
+B minima-backbone,256,real,ASC,100%,4.5,5.7,2.9
+B minima-backbone,256,real,DESC,100%,7.7,7.6,3.2
+B minima-backbone,256,real,ASC+DESC,100%,3.2,3.4,1.8
+"classical (chan, med0)",256,synthetic,ASC,100%,7.4,7.7,4.1
+"classical (chan, med0)",256,synthetic,DESC,100%,6.9,8.8,4.6
+"classical (chan, med0)",256,synthetic,ASC+DESC,100%,3.3,3.5,1.8
+A scratch,256,synthetic,ASC,100%,4.3,5.8,2.7
+A scratch,256,synthetic,DESC,100%,7.7,7.5,3.9
+A scratch,256,synthetic,ASC+DESC,100%,3.5,4.2,2.1
+B minima-backbone,256,synthetic,ASC,100%,4.5,5.7,2.9
+B minima-backbone,256,synthetic,DESC,100%,7.6,7.6,3.2
+B minima-backbone,256,synthetic,ASC+DESC,100%,3.2,3.4,1.8

@@ -13,3 +13,7 @@ PROJECT_LOG.backup*
 __pycache__/
 .ipynb_checkpoints/
 .claude/
+
+# exceptions: the trained model, result tables and the 3-city sample data are part of the repo
+!model/*.pt
+!sample_data/**/*.tif
