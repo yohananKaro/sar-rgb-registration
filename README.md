@@ -66,7 +66,7 @@ Everything needed is in this repository:
 * `results/`: the evaluation table of the 22 held-out cities and the SAR reference per city
 * `sample_data/sar_rgb_fresh/`: 9 GeoTIFFs of 3 brand-new cities (Beer Sheva, Lyon, Ankara): RGB + ascending/descending mean SAR
 
-1. Copy them to your Google Drive: the `.pt` file and the two `.csv` files into `MyDrive/sar_rgb_results/`, the 9 GeoTIFFs into `MyDrive/sar_rgb_fresh/`.
+1. Copy them to your Google Drive, inside one project folder: the `.pt` file and the two `.csv` files into `MyDrive/sar-rgb-registration/sar_rgb_results/`, the 9 GeoTIFFs into `MyDrive/sar-rgb-registration/sar_rgb_fresh/`. (To use another location, change `ROOT` in the setup cell.)
 2. Open `colab/SARRGB_NB7_showcase.ipynb` in Colab, choose a T4 GPU, Run all (about 10 minutes).
 
 **Your own city:** add it to the `FRESH` list in `build_dataset_v3.py`, run `python build_dataset_v3.py scan --fresh` and
